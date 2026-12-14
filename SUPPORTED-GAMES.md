@@ -1,6 +1,6 @@
 # Supported games
 
-**159 games** — 120 engine-curated · 39 Nexus-only. Generated 2026-12-07T06:03:56Z.
+**159 games** — 120 engine-curated · 39 Nexus-only. Generated 2026-12-14T06:04:29Z.
 
 **Engine-curated** games get quick-pick setup — the launcher knows the engine and mod folder. **Nexus-only** games are identified on Nexus Mods; the launcher detects the engine from the game folder at runtime.
 
